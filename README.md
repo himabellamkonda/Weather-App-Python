@@ -1,35 +1,21 @@
-🌦️ Python Weather App
-  -->A simple and efficient command-line tool that fetches real-time weather data for any city in the world using the OpenWeatherMap API.
+# 🌦️ Python Weather CLI Application
 
-🚀 Features
-  ---->Real-time Data: Fetches live weather conditions (Cloudiness, Rain, etc.).
-  ---->Accurate Temperature: Displays the current temperature in Fahrenheit (rounded for readability).
-  ---->Error Handling: Includes a check for invalid city names to prevent crashes.
+A lightweight Command Line Interface (CLI) tool built in Python that fetches real-time weather information for any city worldwide using the **OpenWeatherMap API**.
 
-🛠️ Tech Stack
-  ---->Language: Python 3
-  ---->Libraries: requests (for API calls)
-  ---->API: OpenWeatherMap
+## 📝 Description
+This project demonstrates the ability to interact with external web services (REST APIs) and process live data. It allows users to input a city name and instantly receive current sky conditions and temperature.
 
-📋 How to Install and Run
-Clone the repository:
-git clone https://github.com/himabellamkonda/weather-app-python.git
+## 🚀 Key Features
+* **Real-Time Data:** Integrates with OpenWeatherMap API for live updates.
+* **Smart Data Parsing:** Extracts and rounds temperature data for better readability.
+* **Error Handling:** Detects "404 - City Not Found" errors to prevent crashes.
 
-Install the required library:
-pip install requests
+## 🛠️ Built With
+* **Python 3.x**
+* **Requests Library** (for HTTP networking)
+* **OpenWeatherMap API** (data source)
 
-Run the application:
-python weather_app.py
-
-📸 Usage Example
-
-Enter city: London
-The weather in London is: Clouds
-The temperature in London is: 52ºF
--------------------------------------------------------------------------------------------------
-📜 Future Enhancements 
-  ---->[ ] Add a 5-day weather forecast.
-
-  ---->[ ] Implement a Graphical User Interface (GUI) using Tkinter.
-
-  ---->[ ] Add support for Celsius/Metric units.
+## ⚙️ Installation & Usage
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/himabellamkonda/weather-app-python.git](https://github.com/himabellamkonda/weather-app-python.git)
